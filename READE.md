@@ -7,7 +7,7 @@
 ↓プロンプト
 ```
 ## 添付画像の通り、HTMLの骨組みを作成してください。
-![alt text](卒業課題_PC.png)
+卒業課題_PC.png
 ```
 ↓copilot
 ```html
@@ -724,4 +724,5 @@ document.addEventListener('DOMContentLoaded', function () {
 AIが出力したコードが全て正しい訳ではないため、以下のスキルを身に付ける必要があると感じた。
 - コードから意図をくみ取る能力
 - コードの修正力
+
 - ベストなアウトプットしてもらうためのプロンプト作成
